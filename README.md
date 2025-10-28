@@ -9,7 +9,7 @@
 [Русский](https://www.readme-i18n.com/dingyufei615/ai-code-review-helper?lang=ru) | 
 [中文](https://www.readme-i18n.com/dingyufei615/ai-code-review-helper?lang=zh)
 
-# AI Code Review Helper
+# AI Code Review Helper所发生的
 
 一个基于 LLM 的自动化代码审查助手。通过 GitHub/GitLab Webhook 监听 PR/MR 变更，调用 AI 分析代码，并将审查意见自动评论到 PR/MR，同时支持多种通知渠道。
 
